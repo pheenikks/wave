@@ -101,4 +101,4 @@ CPU        0.0 %    (averaged over 2 seconds)
 
 # License
 
-**MIT license, see [LICENSE](LICENSE).**
+**GPLv3 license, see [LICENSE](LICENSE).**
